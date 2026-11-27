@@ -114,36 +114,45 @@ These indicators help transform raw transaction records into meaningful customer
 
 ## 🧮 Analytical Calculations
 
-### Average Transaction Amount
+### 1. Average Transaction Amount
 
-\[
-\text{Average Amount} =
-\frac{\sum \text{Transaction Amounts}}{\text{Number of Transactions}}
-\]
+**Average Transaction Amount = Total Transaction Amount / Number of Transactions**
 
-### Transaction Frequency
+### 2. Total Transaction Volume
 
-\[
-\text{Transaction Frequency} =
-\text{Count of Customer Transactions}
-\]
+**Total Transaction Volume = Sum of All Transaction Amounts**
 
-### Total Transaction Volume
+### 3. Transaction Frequency
 
-\[
-\text{Total Volume} =
-\sum_{i=1}^{n} \text{Transaction Amount}_i
-\]
+**Transaction Frequency = Number of Transactions per Customer**
 
-### Customer Average Transaction Value
+### 4. Customer Average Transaction Value (ATV)
 
-\[
-\text{Customer ATV} =
-\frac{\text{Customer Total Amount}}
-{\text{Customer Transaction Count}}
-\]
+**Customer ATV = Customer Total Transaction Amount / Customer Transaction Count**
 
-These calculations provide a foundation for understanding transaction intensity and customer financial activity.
+### 5. Total Credit Amount
+
+**Total Credit Amount = Sum of All Credit Transactions**
+
+### 6. Total Debit Amount
+
+**Total Debit Amount = Sum of All Debit Transactions**
+
+These calculations help quantify transaction volume, customer activity, and individual spending behavior.
+
+
+
+### Notation
+
+| Symbol | Meaning |
+|---|---|
+| \(N\) | Total number of transactions |
+| \(A_i\) | Amount of transaction \(i\) |
+| \(C_i\) | Customer ID associated with transaction \(i\) |
+| \(j\) | Specific customer identifier |
+| \(I(\cdot)\) | Indicator function (1 if true, 0 otherwise) |
+
+These metrics help quantify transaction volume, customer activity, and individual transaction behavior.
 
 ## 📈 Key Business Insights
 
